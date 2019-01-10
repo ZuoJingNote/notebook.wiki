@@ -72,16 +72,3 @@
 * `<cite>`元素定义作品的标题。浏览器通常`<cite>`以斜体显示元素。
 ### 双向覆盖`<bdo>`
 `<bdo>`元素定义了文字显示方向。如`<bdo dir="rtl">This line will be written from right to left</bdo>`
-
-# 不常用标签
-### 引文`<q>`&`<blockquote>`
-* `<q>`用于简短引用，浏览器通常在`<q>`元素周围插入引号
-* `<blockquote>`表示从另一个源引用的部分。浏览器通常缩进`<blockquote>`元素。格式为：`<blockquote cite=""></blockquote>`
-### 缩写`<abbr>`
-* `<abbr>`元素定义缩写或首字母缩略词。标记缩写可以为浏览器，翻译系统和搜索引擎提供有用的信息。例如`<abbr title="World Health Organization">WHO</abbr>`
-### 地址`<address>`
-* `<address>`元素定义文档或文章的联系信息（作者/所有者）。该`<address>`元件通常被显示在斜体。大多数浏览器会在元素之前和之后添加换行符。
-### 作品标题`<cite>`
-* `<cite>`元素定义作品的标题。浏览器通常`<cite>`以斜体显示元素。
-### 双向覆盖`<bdo>`
-`<bdo>`元素定义了文字显示方向。如`<bdo dir="rtl">This line will be written from right to left</bdo>`
