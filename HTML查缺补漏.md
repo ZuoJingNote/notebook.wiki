@@ -60,6 +60,15 @@
   <area shape="circle" coords="337,300,44" alt="Coffee" href="coffee.htm">
 </map>
 ```
+# HTML表格
+`<th>`：表头`<tr>`：表行`<td>`：表数据（单元）
+## 添加边框间距
+边框间距指定单元格之间的间距。要设置表的边框间距，请使用CSS border-spacing属性。如果表格有折叠边框，border-spacing则无效。
+## 跨越多行/多列单元格
+rowspan/colspan
+## 添加表格标题
+使用`<caption>`，要紧跟在`<table>`标签之后。
+
 # 不常用标签
 ### 引文`<q>`&`<blockquote>`
 * `<q>`用于简短引用，浏览器通常在`<q>`元素周围插入引号
